@@ -1,0 +1,19 @@
+return {
+ ["line_heights"]={
+ },
+ ["last_syllables"]={
+  ["b9523d5580e54c21603e615925a8e71aef8881f0.1"]={
+   [47]=47,
+   [29]=29,
+   [50]=50,
+   [15]=15,
+  },
+ },
+ ["saved_lengths"]={
+ },
+ ["saved_newline_before_euouae"]={
+ },
+ ["state_hashes"]={
+  ["b9523d5580e54c21603e615925a8e71aef8881f0.1"]="cf4154cd3741413133fe82c32f2544d6",
+ },
+}

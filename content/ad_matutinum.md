@@ -4,12 +4,12 @@
 
 ![](domine_labia)
 
-\label{deus_in_adiutorium}
+\label{deusInAdiutorium}
 
 ![](deus_in_adiutorium)
 
 
-#### Ad invitatorium
+### Ad invitatorium <Ad Matutinum>
 
 ![](surrexit_dominus_vere)
 
@@ -42,10 +42,10 @@
 
 > Cantatores~: *Surréxit Dóminus*. Chorus~: *Alléluia*.
 
-> Hymni et Capitula non dicuntur in aliqua Horarum, nec Versiculi,
+> Hymni et capitula non dicuntur in aliqua Horarum, nec \kern1pt*\V*\unskip,
 > nisi in Nocturno.
 
-#### Ad Nocturnum
+### Ad Nocturnum <Ad Matutinum>
 
 ![](ego_sum)
 
@@ -54,6 +54,8 @@
 ![](ego_sum.ant)
 
 ![](postulavi)
+
+\eject
 
 @(1g)[2G: Psalmus 2]
 
@@ -67,7 +69,9 @@
 
 ![](surrexit_dominus_de_spulcro)
 
-![](pater_noster)
+\noindent Pater noster *secreto usque ad*§
+\V Et ne nos inducas in tentatiónem.§
+\R Sed líbera nos a malo.
 
 #### Absolutio
 
@@ -77,7 +81,7 @@
 
 #### Benedictio
 
-Evangélica léctio * sit nobis salus et protéctio.§
+Evangélica léctio * sit nobis salus et protéctio.
 \R Amen.
 
 \lecture Léctio sancti Evangélii secúndum Marcum
@@ -111,7 +115,7 @@ Tu autem, Dómine, miserére nobis.
 
 #### Benedictio
 
-Divínum auxílium máneat semper nobíscum.§
+Divínum auxílium máneat semper nobíscum.
 \R Amen.
 
 #### Lectio II
@@ -142,7 +146,7 @@ Tu autem, Dómine, miserére nobis.
 
 #### Benedictio
 
-Ad societátem cívium supernórum perdúcat nos Rex Angelórum.§
+Ad societátem cívium supernórum perdúcat nos Rex Angelórum.
 \R Amen.
 
 #### Lectio III
@@ -150,8 +154,8 @@ Ad societátem cívium supernórum perdúcat nos Rex Angelórum.§
 :In sua ergo ac nostra festivitáte Angelus
 in albis véstibus appáruit: quia dum nos per
 resurrectiónem Domínicam ad supérna redúcimur,
-cæléstis pátriæ damna reparántur. Sed quid adveniéntes féminas affátur,
-audiámus: Nolíte expavéscere. Ac si apérte dicat,
+cæléstis pátriæ damna reparántur.\vadjust{\eject} Sed quid adveniéntes féminas affátur,
+audiámus: Nolíte expavéscere. Ac si apérte dicat:
 Páveant illi, qui non amant advéntum supernórum cívium:
 pertiméscant, qui carnálibus desidériis pressi,
 ad eórum se societátem pertíngere posse despérant.

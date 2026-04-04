@@ -1,5 +1,5 @@
-This is LuaHBTeX, Version 1.18.0 (TeX Live 2024)  (format=lualatex 2024.7.18)  4 APR 2026 15:49
- system commands enabled.
+This is LuaHBTeX, Version 1.18.0 (TeX Live 2024)  (format=lualatex 2024.7.18)  4 APR 2026 22:52
+ restricted system commands enabled.
 **haec_dies.tex
 (./haec_dies.tex
 LaTeX2e <2023-11-01> patch level 1
@@ -411,6 +411,7 @@ Custom whatsit marker = 1
 Module gregoriotex Info: marker whatsit id is 1 on input line 121
 
 (build/haec_dies.gaux)
+Module gregoriotex Info: Reading build/haec_dies.gaux on input line 125
 Inserting `gregoriotex.write_greaux' in `finish_pdffile'.
 \gre@gaux=\write3
 \gre@read@temp=\read3
@@ -928,8 +929,8 @@ Package pdflscape Info: Auto-detected driver: pdftex on input line 81.
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-Module gregoriotex Info: Processing gabc snippet... on input line 15
-Module gregoriotex Info: will use gregorio on input line 15
+Module gregoriotex Info: Processing gabc snippet... on input line 12
+Module gregoriotex Info: will use gregorio on input line 12
 Removing  `luaotfload.harf.finalize_vlist' from `post_linebreak_filter'.
 Removing  `Hook after line break' from `post_linebreak_filter'.
 Inserting `gregoriotex.post_linebreak' in `post_linebreak_filter'.
@@ -953,21 +954,18 @@ L3 programming layer <2024-02-20>
 Here is how much of LuaTeX's memory you used:
  25816 strings out of 476447
  100000,1977958 words of node,token memory allocated
- 3613 words of node memory still in use:
+ 3633 words of node memory still in use:
    41 hlist, 3 vlist, 11 rule, 1 local_par, 41 glue, 53 kern, 56 penalty, 31 gly
-ph, 793 attribute, 66 glue_spec, 93 attribute_list, 1 write, 1 user_defined node
+ph, 803 attribute, 66 glue_spec, 93 attribute_list, 1 write, 1 user_defined node
 s
-   avail lists: 2:6874,3:586,4:8,5:1117,6:125,7:1341,9:1879,10:5
+   avail lists: 2:7014,3:590,4:8,5:1137,6:129,7:1369,9:1931,10:5
  47644 multiletter control sequences out of 65536+600000
- 50 fonts using 8067119 bytes
+ 49 fonts using 7976071 bytes
  84i,5n,106p,650b,230s stack positions out of 10000i,1000n,20000p,200000b,200000s
-Module gregoriotex Info: Writing build/haec_dies.gaux on input line 0
-Module gregoriotex Warning: Line heights or variable brace lengths may have chan
-ged. Rerun to fix. on input line 0
 </Users/ljw/Library/Fonts/PlantinStd-Light.otf></usr/local/texlive/2024/texmf-di
 st/fonts/truetype/public/gregoriotex/greciliae.ttf></Users/ljw/Library/Fonts/Sab
 on.ttf>
-Output written on haec_dies.pdf (4 pages, 20238 bytes).
+Output written on haec_dies.pdf (4 pages, 20250 bytes).
 
 PDF statistics: 38 PDF objects out of 1000 (max. 8388607)
  22 compressed objects within 1 object stream

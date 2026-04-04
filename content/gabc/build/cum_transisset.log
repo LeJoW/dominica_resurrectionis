@@ -1,5 +1,5 @@
-This is LuaHBTeX, Version 1.18.0 (TeX Live 2024)  (format=lualatex 2024.7.18)  4 APR 2026 14:46
- system commands enabled.
+This is LuaHBTeX, Version 1.18.0 (TeX Live 2024)  (format=lualatex 2024.7.18)  4 APR 2026 22:45
+ restricted system commands enabled.
 **cum_transisset.tex
 (./cum_transisset.tex
 LaTeX2e <2023-11-01> patch level 1
@@ -411,6 +411,7 @@ Custom whatsit marker = 1
 Module gregoriotex Info: marker whatsit id is 1 on input line 121
 
 (build/cum_transisset.gaux)
+Module gregoriotex Info: Reading build/cum_transisset.gaux on input line 125
 Inserting `gregoriotex.write_greaux' in `finish_pdffile'.
 \gre@gaux=\write3
 \gre@read@temp=\read3
@@ -769,10 +770,10 @@ Package: wrapfig 2003/01/31  v 3.6
 \correction=\dimen281
 )
 (../../process/tex2pdf/glib/check-syllabs.tex)
-Inserting `Hook after line break' in `post_linebreak_filter'.)
-No file cum_transisset.aux.
-
+Inserting `Hook after line break' in `post_linebreak_filter'.) (./build/cum_tra
+nsisset.aux)
 \openout1 = cum_transisset.aux
+
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 3.
 LaTeX Font Info:    ... okay on input line 3.
 LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 3.
@@ -784,6 +785,7 @@ LaTeX Font Info:    ... okay on input line 3.
 LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 3.
 LaTeX Font Info:    Trying to load font information for TS1+cmr on input line 3
 .
+
 (/usr/local/texlive/2024/texmf-dist/tex/latex/base/ts1cmr.fd
 File: ts1cmr.fd 2023/04/13 v2.5m Standard LaTeX font definitions
 )
@@ -950,22 +952,20 @@ L3 programming layer <2024-02-20>
 )
 
 Here is how much of LuaTeX's memory you used:
- 25812 strings out of 476447
- 100000,1977958 words of node,token memory allocated
- 1821 words of node memory still in use:
-   16 hlist, 3 vlist, 9 rule, 3 local_par, 11 glue, 14 kern, 2 penalty, 29 glyph
-, 352 attribute, 66 glue_spec, 44 attribute_list, 1 write, 1 user_defined nodes
-   avail lists: 2:16234,3:1279,4:14,5:2215,6:211,7:2343,9:3270,10:12,11:5
- 47645 multiletter control sequences out of 65536+600000
+ 25818 strings out of 476447
+ 125005,1977958 words of node,token memory allocated
+ 1971 words of node memory still in use:
+   18 hlist, 3 vlist, 11 rule, 1 local_par, 14 glue, 15 kern, 7 penalty, 29 glyp
+h, 389 attribute, 67 glue_spec, 47 attribute_list, 1 write, 1 user_defined nodes
+
+   avail lists: 2:18344,3:1412,4:19,5:2459,6:213,7:2504,9:3440,10:17,11:4
+ 47646 multiletter control sequences out of 65536+600000
  49 fonts using 7976071 bytes
  84i,5n,106p,655b,230s stack positions out of 10000i,1000n,20000p,200000b,200000s
-Module gregoriotex Info: Writing build/cum_transisset.gaux on input line 0
-Module gregoriotex Warning: Line heights or variable brace lengths may have chan
-ged. Rerun to fix. on input line 0
 </Users/ljw/Library/Fonts/PlantinStd-Light.otf></usr/local/texlive/2024/texmf-di
 st/fonts/truetype/public/gregoriotex/greciliae.ttf></Users/ljw/Library/Fonts/Sab
 on.ttf>
-Output written on cum_transisset.pdf (9 pages, 24645 bytes).
+Output written on cum_transisset.pdf (9 pages, 25623 bytes).
 
 PDF statistics: 53 PDF objects out of 1000 (max. 8388607)
  32 compressed objects within 1 object stream

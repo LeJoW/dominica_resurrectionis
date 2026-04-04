@@ -1,5 +1,5 @@
-This is LuaHBTeX, Version 1.18.0 (TeX Live 2024)  (format=lualatex 2024.7.18)  4 APR 2026 14:10
- system commands enabled.
+This is LuaHBTeX, Version 1.18.0 (TeX Live 2024)  (format=lualatex 2024.7.18)  4 APR 2026 22:40
+ restricted system commands enabled.
 **94.5.tex
 (./94.5.tex
 LaTeX2e <2023-11-01> patch level 1
@@ -749,12 +749,12 @@ Package fontspec Info: Font family 'PlantinStd-Light(1)' created for font
 (fontspec)             - 'small caps'  (m/sc) with NFSS spec.: 
 
 \gregoLineDepth=\dimen276
-Module gregoriotex Info: greciliae-hollow : gre@font@variant@B : rescaling greci
-liae-hollow to 1500000.0 on input line 44
 Module gregoriotex Info: greciliae-hole : gre@font@variant@C : rescaling grecili
 ae-hole to 1500000.0 on input line 44
 Module gregoriotex Info: greciliae : gre@font@variant@A : rescaling greciliae to
  1500000.0 on input line 44
+Module gregoriotex Info: greciliae-hollow : gre@font@variant@B : rescaling greci
+liae-hollow to 1500000.0 on input line 44
 )
 (../../process/tex2pdf/glib/page-crop.tex
 (/usr/local/texlive/2024/texmf-dist/tex/latex/wrapfig/wrapfig.sty
@@ -954,20 +954,17 @@ L3 programming layer <2024-02-20>
 Here is how much of LuaTeX's memory you used:
  25810 strings out of 476447
  100000,1977958 words of node,token memory allocated
- 1740 words of node memory still in use:
-   21 hlist, 3 vlist, 11 rule, 1 local_par, 17 glue, 22 kern, 19 penalty, 14 gly
-ph, 280 attribute, 66 glue_spec, 36 attribute_list, 1 write, 1 user_defined node
+ 1661 words of node memory still in use:
+   20 hlist, 3 vlist, 11 rule, 1 local_par, 16 glue, 20 kern, 17 penalty, 13 gly
+ph, 263 attribute, 66 glue_spec, 33 attribute_list, 1 write, 1 user_defined node
 s
-   avail lists: 2:8472,3:782,4:16,5:1283,6:94,7:1154,9:1539,10:13,11:2
+   avail lists: 2:8642,3:781,4:13,5:1310,6:98,7:1184,9:1594,10:11,11:2
  47638 multiletter control sequences out of 65536+600000
  45 fonts using 7596135 bytes
  84i,5n,106p,645b,230s stack positions out of 10000i,1000n,20000p,200000b,200000s
-Module gregoriotex Info: Writing build/94.5.gaux on input line 0
-Module gregoriotex Warning: Line heights or variable brace lengths may have chan
-ged. Rerun to fix. on input line 0
 </Users/ljw/Library/Fonts/PlantinStd-Light.otf></usr/local/texlive/2024/texmf-di
 st/fonts/truetype/public/gregoriotex/greciliae.ttf>
-Output written on 94.5.pdf (5 pages, 11429 bytes).
+Output written on 94.5.pdf (5 pages, 11584 bytes).
 
 PDF statistics: 34 PDF objects out of 1000 (max. 8388607)
  20 compressed objects within 1 object stream

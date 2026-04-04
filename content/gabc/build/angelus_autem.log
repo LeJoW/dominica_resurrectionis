@@ -1,5 +1,5 @@
-This is LuaHBTeX, Version 1.18.0 (TeX Live 2024)  (format=lualatex 2024.7.18)  4 APR 2026 15:07
- system commands enabled.
+This is LuaHBTeX, Version 1.18.0 (TeX Live 2024)  (format=lualatex 2024.7.18)  4 APR 2026 22:44
+ restricted system commands enabled.
 **angelus_autem.tex
 (./angelus_autem.tex
 LaTeX2e <2023-11-01> patch level 1
@@ -411,6 +411,7 @@ Custom whatsit marker = 1
 Module gregoriotex Info: marker whatsit id is 1 on input line 121
 
 (build/angelus_autem.gaux)
+Module gregoriotex Info: Reading build/angelus_autem.gaux on input line 125
 Inserting `gregoriotex.write_greaux' in `finish_pdffile'.
 \gre@gaux=\write3
 \gre@read@temp=\read3
@@ -748,12 +749,12 @@ Package fontspec Info: Font family 'PlantinStd-Light(1)' created for font
 (fontspec)             - 'small caps'  (m/sc) with NFSS spec.: 
 
 \gregoLineDepth=\dimen276
+Module gregoriotex Info: greciliae : gre@font@variant@A : rescaling greciliae to
+ 1500000.0 on input line 44
 Module gregoriotex Info: greciliae-hole : gre@font@variant@C : rescaling grecili
 ae-hole to 1500000.0 on input line 44
 Module gregoriotex Info: greciliae-hollow : gre@font@variant@B : rescaling greci
 liae-hollow to 1500000.0 on input line 44
-Module gregoriotex Info: greciliae : gre@font@variant@A : rescaling greciliae to
- 1500000.0 on input line 44
 )
 (../../process/tex2pdf/glib/page-crop.tex
 (/usr/local/texlive/2024/texmf-dist/tex/latex/wrapfig/wrapfig.sty
@@ -769,10 +770,10 @@ Package: wrapfig 2003/01/31  v 3.6
 \correction=\dimen281
 )
 (../../process/tex2pdf/glib/check-syllabs.tex)
-Inserting `Hook after line break' in `post_linebreak_filter'.)
-No file angelus_autem.aux.
-
+Inserting `Hook after line break' in `post_linebreak_filter'.) (./build/angelus
+_autem.aux)
 \openout1 = angelus_autem.aux
+
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 3.
 LaTeX Font Info:    ... okay on input line 3.
 LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 3.
@@ -784,6 +785,7 @@ LaTeX Font Info:    ... okay on input line 3.
 LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 3.
 LaTeX Font Info:    Trying to load font information for TS1+cmr on input line 3
 .
+
 (/usr/local/texlive/2024/texmf-dist/tex/latex/base/ts1cmr.fd
 File: ts1cmr.fd 2023/04/13 v2.5m Standard LaTeX font definitions
 )
@@ -927,8 +929,8 @@ Package pdflscape Info: Auto-detected driver: pdftex on input line 81.
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-Module gregoriotex Info: Processing gabc snippet... on input line 13
-Module gregoriotex Info: will use gregorio on input line 13
+Module gregoriotex Info: Processing gabc snippet... on input line 11
+Module gregoriotex Info: will use gregorio on input line 11
 Removing  `luaotfload.harf.finalize_vlist' from `post_linebreak_filter'.
 Removing  `Hook after line break' from `post_linebreak_filter'.
 Inserting `gregoriotex.post_linebreak' in `post_linebreak_filter'.
@@ -939,10 +941,9 @@ Inserting `gregoriotex.disable_hyphenation' in `hyphenate'.
 Inserting `Babel.hyphenate' in `hyphenate'. [1
 
 {/usr/local/texlive/2024/texmf-var/fonts/map/pdftex/updmap/pdftex.map}]
-[2]
 Removing  `gregoriotex.post_linebreak' from `post_linebreak_filter'.
-Removing  `gregoriotex.disable_hyphenation' from `hyphenate'. [3] [4] (./build/
-angelus_autem.aux)
+Removing  `gregoriotex.disable_hyphenation' from `hyphenate'.
+[2] [3] (./build/angelus_autem.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-02-20>
@@ -950,26 +951,23 @@ L3 programming layer <2024-02-20>
 )
 
 Here is how much of LuaTeX's memory you used:
- 25810 strings out of 476447
+ 25814 strings out of 476447
  100000,1977958 words of node,token memory allocated
- 1482 words of node memory still in use:
-   19 hlist, 3 vlist, 11 rule, 1 local_par, 15 glue, 15 kern, 12 penalty, 9 glyp
-h, 217 attribute, 67 glue_spec, 29 attribute_list, 1 write, 1 user_defined nodes
-
-   avail lists: 2:6364,3:607,4:10,5:970,6:74,7:927,9:1211,10:8
- 47643 multiletter control sequences out of 65536+600000
- 49 fonts using 7976071 bytes
+ 1509 words of node memory still in use:
+   19 hlist, 3 vlist, 11 rule, 1 local_par, 15 glue, 15 kern, 12 penalty, 10 gly
+ph, 227 attribute, 67 glue_spec, 29 attribute_list, 1 write, 1 user_defined node
+s
+   avail lists: 2:5634,3:528,4:8,5:860,6:68,7:823,9:1084,10:6
+ 47642 multiletter control sequences out of 65536+600000
+ 48 fonts using 7881183 bytes
  84i,5n,106p,654b,230s stack positions out of 10000i,1000n,20000p,200000b,200000s
-Module gregoriotex Info: Writing build/angelus_autem.gaux on input line 0
-Module gregoriotex Warning: Line heights or variable brace lengths may have chan
-ged. Rerun to fix. on input line 0
 </Users/ljw/Library/Fonts/PlantinStd-Light.otf></usr/local/texlive/2024/texmf-di
 st/fonts/truetype/public/gregoriotex/greciliae.ttf></Users/ljw/Library/Fonts/Sab
 on.ttf>
-Output written on angelus_autem.pdf (4 pages, 19137 bytes).
+Output written on angelus_autem.pdf (3 pages, 17898 bytes).
 
-PDF statistics: 38 PDF objects out of 1000 (max. 8388607)
- 22 compressed objects within 1 object stream
+PDF statistics: 35 PDF objects out of 1000 (max. 8388607)
+ 20 compressed objects within 1 object stream
  0 named destinations out of 1000 (max. 131072)
  1 words of extra memory for PDF output out of 10000 (max. 100000000)
 

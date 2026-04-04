@@ -1,5 +1,5 @@
-This is LuaHBTeX, Version 1.18.0 (TeX Live 2024)  (format=lualatex 2024.7.18)  4 APR 2026 15:12
- system commands enabled.
+This is LuaHBTeX, Version 1.18.0 (TeX Live 2024)  (format=lualatex 2024.7.18)  4 APR 2026 22:50
+ restricted system commands enabled.
 **et_ecce.ant.tex
 (./et_ecce.ant.tex
 LaTeX2e <2023-11-01> patch level 1
@@ -411,6 +411,7 @@ Custom whatsit marker = 1
 Module gregoriotex Info: marker whatsit id is 1 on input line 121
 
 (build/et_ecce.ant.gaux)
+Module gregoriotex Info: Reading build/et_ecce.ant.gaux on input line 125
 Inserting `gregoriotex.write_greaux' in `finish_pdffile'.
 \gre@gaux=\write3
 \gre@read@temp=\read3
@@ -748,12 +749,12 @@ Package fontspec Info: Font family 'PlantinStd-Light(1)' created for font
 (fontspec)             - 'small caps'  (m/sc) with NFSS spec.: 
 
 \gregoLineDepth=\dimen276
+Module gregoriotex Info: greciliae : gre@font@variant@A : rescaling greciliae to
+ 1500000.0 on input line 44
 Module gregoriotex Info: greciliae-hollow : gre@font@variant@B : rescaling greci
 liae-hollow to 1500000.0 on input line 44
 Module gregoriotex Info: greciliae-hole : gre@font@variant@C : rescaling grecili
 ae-hole to 1500000.0 on input line 44
-Module gregoriotex Info: greciliae : gre@font@variant@A : rescaling greciliae to
- 1500000.0 on input line 44
 )
 (../../process/tex2pdf/glib/page-crop.tex
 (/usr/local/texlive/2024/texmf-dist/tex/latex/wrapfig/wrapfig.sty
@@ -769,10 +770,10 @@ Package: wrapfig 2003/01/31  v 3.6
 \correction=\dimen281
 )
 (../../process/tex2pdf/glib/check-syllabs.tex)
-Inserting `Hook after line break' in `post_linebreak_filter'.)
-No file et_ecce.ant.aux.
-
+Inserting `Hook after line break' in `post_linebreak_filter'.) (./build/et_ecce
+.ant.aux)
 \openout1 = et_ecce.ant.aux
+
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 3.
 LaTeX Font Info:    ... okay on input line 3.
 LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 3.
@@ -784,6 +785,7 @@ LaTeX Font Info:    ... okay on input line 3.
 LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 3.
 LaTeX Font Info:    Trying to load font information for TS1+cmr on input line 3
 .
+
 (/usr/local/texlive/2024/texmf-dist/tex/latex/base/ts1cmr.fd
 File: ts1cmr.fd 2023/04/13 v2.5m Standard LaTeX font definitions
 )
@@ -949,23 +951,20 @@ L3 programming layer <2024-02-20>
 )
 
 Here is how much of LuaTeX's memory you used:
- 25803 strings out of 476447
+ 25813 strings out of 476447
  100000,1977958 words of node,token memory allocated
- 1446 words of node memory still in use:
+ 1466 words of node memory still in use:
    18 hlist, 3 vlist, 11 rule, 1 local_par, 14 glue, 15 kern, 12 penalty, 9 glyp
-h, 208 attribute, 67 glue_spec, 28 attribute_list, 1 write, 1 user_defined nodes
+h, 218 attribute, 67 glue_spec, 28 attribute_list, 1 write, 1 user_defined nodes
 
-   avail lists: 2:4153,3:455,4:6,5:720,6:53,7:705,9:876,10:4,11:2
- 47636 multiletter control sequences out of 65536+600000
+   avail lists: 2:4263,3:459,4:5,5:742,6:57,7:735,9:928,10:3,11:2
+ 47641 multiletter control sequences out of 65536+600000
  48 fonts using 7826783 bytes
  84i,5n,106p,652b,230s stack positions out of 10000i,1000n,20000p,200000b,200000s
-Module gregoriotex Info: Writing build/et_ecce.ant.gaux on input line 0
-Module gregoriotex Warning: Line heights or variable brace lengths may have chan
-ged. Rerun to fix. on input line 0
 </Users/ljw/Library/Fonts/PlantinStd-Light.otf></usr/local/texlive/2024/texmf-di
 st/fonts/truetype/public/gregoriotex/greciliae.ttf></Users/ljw/Library/Fonts/Sab
 on.ttf>
-Output written on et_ecce.ant.pdf (3 pages, 19245 bytes).
+Output written on et_ecce.ant.pdf (3 pages, 19256 bytes).
 
 PDF statistics: 35 PDF objects out of 1000 (max. 8388607)
  20 compressed objects within 1 object stream

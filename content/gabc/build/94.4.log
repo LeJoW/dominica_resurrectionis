@@ -1,5 +1,5 @@
-This is LuaHBTeX, Version 1.18.0 (TeX Live 2024)  (format=lualatex 2024.7.18)  4 APR 2026 14:09
- system commands enabled.
+This is LuaHBTeX, Version 1.18.0 (TeX Live 2024)  (format=lualatex 2024.7.18)  4 APR 2026 22:40
+ restricted system commands enabled.
 **94.4.tex
 (./94.4.tex
 LaTeX2e <2023-11-01> patch level 1
@@ -751,10 +751,10 @@ Package fontspec Info: Font family 'PlantinStd-Light(1)' created for font
 \gregoLineDepth=\dimen276
 Module gregoriotex Info: greciliae : gre@font@variant@A : rescaling greciliae to
  1500000.0 on input line 44
-Module gregoriotex Info: greciliae-hollow : gre@font@variant@B : rescaling greci
-liae-hollow to 1500000.0 on input line 44
 Module gregoriotex Info: greciliae-hole : gre@font@variant@C : rescaling grecili
 ae-hole to 1500000.0 on input line 44
+Module gregoriotex Info: greciliae-hollow : gre@font@variant@B : rescaling greci
+liae-hollow to 1500000.0 on input line 44
 )
 (../../process/tex2pdf/glib/page-crop.tex
 (/usr/local/texlive/2024/texmf-dist/tex/latex/wrapfig/wrapfig.sty
@@ -954,20 +954,17 @@ L3 programming layer <2024-02-20>
 Here is how much of LuaTeX's memory you used:
  25810 strings out of 476447
  100000,1977958 words of node,token memory allocated
- 1752 words of node memory still in use:
-   22 hlist, 3 vlist, 11 rule, 1 local_par, 17 glue, 22 kern, 18 penalty, 12 gly
-ph, 289 attribute, 66 glue_spec, 37 attribute_list, 1 write, 1 user_defined node
+ 1673 words of node memory still in use:
+   21 hlist, 3 vlist, 11 rule, 1 local_par, 16 glue, 20 kern, 16 penalty, 11 gly
+ph, 272 attribute, 66 glue_spec, 34 attribute_list, 1 write, 1 user_defined node
 s
-   avail lists: 2:9552,3:874,4:19,5:1425,6:104,7:1274,9:1702,10:16
+   avail lists: 2:9732,3:877,4:13,5:1455,6:108,7:1305,9:1757,10:11
  47638 multiletter control sequences out of 65536+600000
  45 fonts using 7596135 bytes
  84i,5n,106p,645b,230s stack positions out of 10000i,1000n,20000p,200000b,200000s
-Module gregoriotex Info: Writing build/94.4.gaux on input line 0
-Module gregoriotex Warning: Line heights or variable brace lengths may have chan
-ged. Rerun to fix. on input line 0
 </Users/ljw/Library/Fonts/PlantinStd-Light.otf></usr/local/texlive/2024/texmf-di
 st/fonts/truetype/public/gregoriotex/greciliae.ttf>
-Output written on 94.4.pdf (5 pages, 10897 bytes).
+Output written on 94.4.pdf (5 pages, 11052 bytes).
 
 PDF statistics: 34 PDF objects out of 1000 (max. 8388607)
  20 compressed objects within 1 object stream

@@ -1,5 +1,5 @@
-This is LuaHBTeX, Version 1.18.0 (TeX Live 2024)  (format=lualatex 2024.7.18)  4 APR 2026 14:42
- system commands enabled.
+This is LuaHBTeX, Version 1.18.0 (TeX Live 2024)  (format=lualatex 2024.7.18)  4 APR 2026 22:43
+ restricted system commands enabled.
 **angelus.tex
 (./angelus.tex
 LaTeX2e <2023-11-01> patch level 1
@@ -749,12 +749,12 @@ Package fontspec Info: Font family 'PlantinStd-Light(1)' created for font
 (fontspec)             - 'small caps'  (m/sc) with NFSS spec.: 
 
 \gregoLineDepth=\dimen276
+Module gregoriotex Info: greciliae-hole : gre@font@variant@C : rescaling grecili
+ae-hole to 1500000.0 on input line 44
 Module gregoriotex Info: greciliae : gre@font@variant@A : rescaling greciliae to
  1500000.0 on input line 44
 Module gregoriotex Info: greciliae-hollow : gre@font@variant@B : rescaling greci
 liae-hollow to 1500000.0 on input line 44
-Module gregoriotex Info: greciliae-hole : gre@font@variant@C : rescaling grecili
-ae-hole to 1500000.0 on input line 44
 )
 (../../process/tex2pdf/glib/page-crop.tex
 (/usr/local/texlive/2024/texmf-dist/tex/latex/wrapfig/wrapfig.sty
@@ -938,12 +938,18 @@ Inserting `luaotfload.harf.finalize_vlist' in `post_linebreak_filter'.
 Inserting `Hook after line break' in `post_linebreak_filter'.
 Removing  `Babel.hyphenate' from `hyphenate'.
 Inserting `gregoriotex.disable_hyphenation' in `hyphenate'.
-Inserting `Babel.hyphenate' in `hyphenate'. [1
+Inserting `Babel.hyphenate' in `hyphenate'.
+Underfull \hbox (badness 1014) in paragraph at lines 7--1818
+[][][][] [] [][][][][] [][][] [] [][][] [][][][] [][][] [][][] [][][] [] [][][]
+[] []  []  [][][] [][][][]
+ []
+
+[1
 
 {/usr/local/texlive/2024/texmf-var/fonts/map/pdftex/updmap/pdftex.map}]
-[2] [3] [4] [5] [6] [7] [8] [9] [10]
+[2] [3] [4] [5] [6] [7] [8] [9] [10] [11]
 Removing  `gregoriotex.post_linebreak' from `post_linebreak_filter'.
-Removing  `gregoriotex.disable_hyphenation' from `hyphenate'. [11] [12] (./buil
+Removing  `gregoriotex.disable_hyphenation' from `hyphenate'. [12] [13] (./buil
 d/angelus.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
@@ -953,25 +959,22 @@ L3 programming layer <2024-02-20>
 
 Here is how much of LuaTeX's memory you used:
  25820 strings out of 476447
- 156254,1977958 words of node,token memory allocated
- 1832 words of node memory still in use:
+ 156259,1977958 words of node,token memory allocated
+ 1857 words of node memory still in use:
    19 hlist, 3 vlist, 11 rule, 1 local_par, 15 glue, 17 kern, 10 penalty, 22 gly
-ph, 334 attribute, 66 glue_spec, 42 attribute_list, 1 write, 1 user_defined node
+ph, 344 attribute, 67 glue_spec, 42 attribute_list, 1 write, 1 user_defined node
 s
-   avail lists: 2:24224,3:1843,4:28,5:3176,6:295,7:3317,9:4652,10:26,11:6
+   avail lists: 2:25754,3:1973,4:14,5:3362,6:296,7:3446,9:4762,10:12,11:5
  47648 multiletter control sequences out of 65536+600000
  49 fonts using 7976071 bytes
  84i,5n,106p,648b,230s stack positions out of 10000i,1000n,20000p,200000b,200000s
-Module gregoriotex Info: Writing build/angelus.gaux on input line 0
-Module gregoriotex Warning: Line heights or variable brace lengths may have chan
-ged. Rerun to fix. on input line 0
 </Users/ljw/Library/Fonts/PlantinStd-Light.otf></usr/local/texlive/2024/texmf-di
 st/fonts/truetype/public/gregoriotex/greciliae.ttf></Users/ljw/Library/Fonts/Sab
 on.ttf>
-Output written on angelus.pdf (12 pages, 27687 bytes).
+Output written on angelus.pdf (13 pages, 28930 bytes).
 
-PDF statistics: 64 PDF objects out of 1000 (max. 8388607)
- 40 compressed objects within 1 object stream
+PDF statistics: 67 PDF objects out of 1000 (max. 8388607)
+ 42 compressed objects within 1 object stream
  0 named destinations out of 1000 (max. 131072)
  1 words of extra memory for PDF output out of 10000 (max. 100000000)
 

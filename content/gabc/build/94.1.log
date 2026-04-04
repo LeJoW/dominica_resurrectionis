@@ -1,5 +1,5 @@
-This is LuaHBTeX, Version 1.18.0 (TeX Live 2024)  (format=lualatex 2024.7.18)  4 APR 2026 14:02
- system commands enabled.
+This is LuaHBTeX, Version 1.18.0 (TeX Live 2024)  (format=lualatex 2024.7.18)  4 APR 2026 22:56
+ restricted system commands enabled.
 **94.1.tex
 (./94.1.tex
 LaTeX2e <2023-11-01> patch level 1
@@ -751,10 +751,10 @@ Package fontspec Info: Font family 'PlantinStd-Light(1)' created for font
 \gregoLineDepth=\dimen276
 Module gregoriotex Info: greciliae-hole : gre@font@variant@C : rescaling grecili
 ae-hole to 1500000.0 on input line 44
-Module gregoriotex Info: greciliae : gre@font@variant@A : rescaling greciliae to
- 1500000.0 on input line 44
 Module gregoriotex Info: greciliae-hollow : gre@font@variant@B : rescaling greci
 liae-hollow to 1500000.0 on input line 44
+Module gregoriotex Info: greciliae : gre@font@variant@A : rescaling greciliae to
+ 1500000.0 on input line 44
 )
 (../../process/tex2pdf/glib/page-crop.tex
 (/usr/local/texlive/2024/texmf-dist/tex/latex/wrapfig/wrapfig.sty
@@ -938,7 +938,13 @@ Inserting `luaotfload.harf.finalize_vlist' in `post_linebreak_filter'.
 Inserting `Hook after line break' in `post_linebreak_filter'.
 Removing  `Babel.hyphenate' from `hyphenate'.
 Inserting `gregoriotex.disable_hyphenation' in `hyphenate'.
-Inserting `Babel.hyphenate' in `hyphenate'. [1
+Inserting `Babel.hyphenate' in `hyphenate'.
+Underfull \hbox (badness 2376) in paragraph at lines 7--430
+ [] [][] [][][][][][][] [][][] [][][][][][][][][][][][] [][][][][][] [][][][][]
+  []  [][][] [][][] [][][][][][][]
+ []
+
+[1
 
 {/usr/local/texlive/2024/texmf-var/fonts/map/pdftex/updmap/pdftex.map}]
 [2]
@@ -954,21 +960,18 @@ L3 programming layer <2024-02-20>
 Here is how much of LuaTeX's memory you used:
  25813 strings out of 476447
  100000,1977958 words of node,token memory allocated
- 1752 words of node memory still in use:
-   22 hlist, 3 vlist, 11 rule, 1 local_par, 17 glue, 22 kern, 18 penalty, 12 gly
-ph, 289 attribute, 66 glue_spec, 37 attribute_list, 1 write, 1 user_defined node
+ 1673 words of node memory still in use:
+   21 hlist, 3 vlist, 11 rule, 1 local_par, 16 glue, 20 kern, 16 penalty, 11 gly
+ph, 272 attribute, 66 glue_spec, 34 attribute_list, 1 write, 1 user_defined node
 s
-   avail lists: 2:6614,3:627,4:10,5:1016,6:77,7:937,9:1252,10:8
+   avail lists: 2:6784,3:617,4:7,5:1036,6:81,7:962,9:1304,10:5
  47641 multiletter control sequences out of 65536+600000
  48 fonts using 7880863 bytes
  84i,5n,106p,645b,230s stack positions out of 10000i,1000n,20000p,200000b,200000s
-Module gregoriotex Info: Writing build/94.1.gaux on input line 0
-Module gregoriotex Warning: Line heights or variable brace lengths may have chan
-ged. Rerun to fix. on input line 0
 </Users/ljw/Library/Fonts/PlantinStd-Light.otf></usr/local/texlive/2024/texmf-di
 st/fonts/truetype/public/gregoriotex/greciliae.ttf></Users/ljw/Library/Fonts/Sab
 on.ttf>
-Output written on 94.1.pdf (4 pages, 17961 bytes).
+Output written on 94.1.pdf (4 pages, 18161 bytes).
 
 PDF statistics: 38 PDF objects out of 1000 (max. 8388607)
  22 compressed objects within 1 object stream

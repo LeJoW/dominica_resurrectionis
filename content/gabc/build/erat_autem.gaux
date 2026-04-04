@@ -1,13 +1,13 @@
 return {
  ["line_heights"]={
-  ["bcbe895de9cc34ebe732f31d86e2bcbb58565732.1"]={
+  ["97c8bcb918c462f11fdb703b0b9688e527b116e3.1"]={
+   [0]={1,11,6,0,0},
    ["last"]=30,
    [30]={2,10,4,0,0},
-   [0]={1,11,6,0,0},
   },
  },
  ["last_syllables"]={
-  ["bcbe895de9cc34ebe732f31d86e2bcbb58565732.1"]={
+  ["97c8bcb918c462f11fdb703b0b9688e527b116e3.1"]={
    [30]=30,
    [13]=13,
   },
@@ -17,6 +17,6 @@ return {
  ["saved_newline_before_euouae"]={
  },
  ["state_hashes"]={
-  ["bcbe895de9cc34ebe732f31d86e2bcbb58565732.1"]="cf4154cd3741413133fe82c32f2544d6",
+  ["97c8bcb918c462f11fdb703b0b9688e527b116e3.1"]="363e128a708a47cdf12271c0d84d2940",
  },
 }

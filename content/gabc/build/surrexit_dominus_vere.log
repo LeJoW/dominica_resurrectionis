@@ -1,5 +1,5 @@
-This is LuaHBTeX, Version 1.18.0 (TeX Live 2024)  (format=lualatex 2024.7.18)  4 APR 2026 13:51
- system commands enabled.
+This is LuaHBTeX, Version 1.18.0 (TeX Live 2024)  (format=lualatex 2024.7.18)  4 APR 2026 22:56
+ restricted system commands enabled.
 **surrexit_dominus_vere.tex
 (./surrexit_dominus_vere.tex
 LaTeX2e <2023-11-01> patch level 1
@@ -750,12 +750,12 @@ Package fontspec Info: Font family 'PlantinStd-Light(1)' created for font
 (fontspec)             - 'small caps'  (m/sc) with NFSS spec.: 
 
 \gregoLineDepth=\dimen276
-Module gregoriotex Info: greciliae : gre@font@variant@A : rescaling greciliae to
- 1500000.0 on input line 44
 Module gregoriotex Info: greciliae-hole : gre@font@variant@C : rescaling grecili
 ae-hole to 1500000.0 on input line 44
 Module gregoriotex Info: greciliae-hollow : gre@font@variant@B : rescaling greci
 liae-hollow to 1500000.0 on input line 44
+Module gregoriotex Info: greciliae : gre@font@variant@A : rescaling greciliae to
+ 1500000.0 on input line 44
 )
 (../../process/tex2pdf/glib/page-crop.tex
 (/usr/local/texlive/2024/texmf-dist/tex/latex/wrapfig/wrapfig.sty
@@ -958,14 +958,14 @@ Here is how much of LuaTeX's memory you used:
    19 hlist, 3 vlist, 11 rule, 1 local_par, 15 glue, 15 kern, 12 penalty, 10 gly
 ph, 227 attribute, 66 glue_spec, 29 attribute_list, 1 write, 1 user_defined node
 s
-   avail lists: 2:2309,3:305,4:4,5:521,6:51,7:563,9:768,10:2
+   avail lists: 2:2319,3:288,4:3,5:503,6:49,7:538,9:738,10:1
  47637 multiletter control sequences out of 65536+600000
  48 fonts using 7880863 bytes
  84i,5n,106p,662b,230s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </Users/ljw/Library/Fonts/PlantinStd-Light.otf></usr/local/texlive/2024/texmf-di
 st/fonts/truetype/public/gregoriotex/greciliae.ttf></Users/ljw/Library/Fonts/Sab
 on.ttf>
-Output written on surrexit_dominus_vere.pdf (2 pages, 16382 bytes).
+Output written on surrexit_dominus_vere.pdf (2 pages, 16342 bytes).
 
 PDF statistics: 32 PDF objects out of 1000 (max. 8388607)
  18 compressed objects within 1 object stream
