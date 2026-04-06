@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.18.0 (TeX Live 2024)  (format=lualatex 2024.7.18)  4 APR 2026 22:48
+This is LuaHBTeX, Version 1.18.0 (TeX Live 2024)  (format=lualatex 2024.7.18)  6 APR 2026 16:27
  restricted system commands enabled.
 **ego_sum.ant.tex
 (./ego_sum.ant.tex
@@ -749,10 +749,10 @@ Package fontspec Info: Font family 'PlantinStd-Light(1)' created for font
 (fontspec)             - 'small caps'  (m/sc) with NFSS spec.: 
 
 \gregoLineDepth=\dimen276
-Module gregoriotex Info: greciliae-hollow : gre@font@variant@B : rescaling greci
-liae-hollow to 1500000.0 on input line 44
 Module gregoriotex Info: greciliae-hole : gre@font@variant@C : rescaling grecili
 ae-hole to 1500000.0 on input line 44
+Module gregoriotex Info: greciliae-hollow : gre@font@variant@B : rescaling greci
+liae-hollow to 1500000.0 on input line 44
 Module gregoriotex Info: greciliae : gre@font@variant@A : rescaling greciliae to
  1500000.0 on input line 44
 )

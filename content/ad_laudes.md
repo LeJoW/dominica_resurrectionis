@@ -1,7 +1,5 @@
 ### Ad Laudes
 
-\noheaderthispage
-
 \V Deus, in adiutórium, p.\thinspace\pageref{deusInAdiutorium}.
 
 #### 1 antiphona \quad\sc viii g
@@ -12,11 +10,15 @@
 
 @(8G)[92G: Psalmus 92]
 
+![](angelus_autem.ant)
+
 \bigskip
 
 ![](et_ecce)
 
 @(7c)[99G: Psalmus 99]
+
+![](et_ecce.ant)
 
 \bigskip
 
@@ -24,6 +26,9 @@
 
 @(8c)[62G: Psalmus 62]
 
+![](erat_autem.ant)
+
+\bigskip
 \bigskip
 
 ![](prae_timore)
@@ -34,10 +39,15 @@
 
 \bigskip
 
+![](prae_timore.ant)
+
+\bigskip
+
 ![](respondens)
 
 @(8G)[148G: Psalmus 148]
 
+![](respondens.ant)
 
 > Capitulum, hymnus et \kern1pt*\V\unskip* non dicuntur, sed eorum loco :
 
@@ -53,10 +63,12 @@
 
 @(8Gsol)[BenedictusG]
 
-\V Dóminus vobíscum.
+![](et_valde_mane.ant)
+
+\V Dóminus vobíscum.§
 \R Et cum spíritu tuo.
 
-\bigskip
+\medskip
 
 #### Orémus {Oratio}
 
@@ -66,8 +78,10 @@ Per eúndem Dóminum nostrum Iesum Christum Fílium tuum, +
 qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus,\* per ómnia sǽcula sæculórum.
 \R Amen.
 
-\V Dóminus vobíscum.
+\V Dóminus vobíscum.§
 \R Et cum spíritu tuo.
+
+\medskip
 
 ![](benedicamus_domino)
 

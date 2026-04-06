@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.18.0 (TeX Live 2024)  (format=lualatex 2024.7.18)  4 APR 2026 22:49
+This is LuaHBTeX, Version 1.18.0 (TeX Live 2024)  (format=lualatex 2024.7.18)  6 APR 2026 16:28
  restricted system commands enabled.
 **erat_autem.tex
 (./erat_autem.tex
@@ -749,10 +749,10 @@ Package fontspec Info: Font family 'PlantinStd-Light(1)' created for font
 (fontspec)             - 'small caps'  (m/sc) with NFSS spec.: 
 
 \gregoLineDepth=\dimen276
-Module gregoriotex Info: greciliae-hollow : gre@font@variant@B : rescaling greci
-liae-hollow to 1500000.0 on input line 44
 Module gregoriotex Info: greciliae-hole : gre@font@variant@C : rescaling grecili
 ae-hole to 1500000.0 on input line 44
+Module gregoriotex Info: greciliae-hollow : gre@font@variant@B : rescaling greci
+liae-hollow to 1500000.0 on input line 44
 Module gregoriotex Info: greciliae : gre@font@variant@A : rescaling greciliae to
  1500000.0 on input line 44
 )
@@ -957,14 +957,14 @@ Here is how much of LuaTeX's memory you used:
    19 hlist, 3 vlist, 11 rule, 1 local_par, 15 glue, 15 kern, 12 penalty, 18 gly
 ph, 299 attribute, 67 glue_spec, 37 attribute_list, 1 write, 1 user_defined node
 s
-   avail lists: 2:4229,3:442,4:7,5:749,6:55,7:726,9:884,10:5,11:5
+   avail lists: 2:4219,3:442,4:7,5:739,6:55,7:724,9:882,10:5,11:5
  47644 multiletter control sequences out of 65536+600000
  49 fonts using 7976071 bytes
  84i,5n,106p,651b,230s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </Users/ljw/Library/Fonts/PlantinStd-Light.otf></usr/local/texlive/2024/texmf-di
 st/fonts/truetype/public/gregoriotex/greciliae.ttf></Users/ljw/Library/Fonts/Sab
 on.ttf>
-Output written on erat_autem.pdf (2 pages, 18922 bytes).
+Output written on erat_autem.pdf (2 pages, 18905 bytes).
 
 PDF statistics: 32 PDF objects out of 1000 (max. 8388607)
  18 compressed objects within 1 object stream

@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.18.0 (TeX Live 2024)  (format=lualatex 2024.7.18)  4 APR 2026 22:44
+This is LuaHBTeX, Version 1.18.0 (TeX Live 2024)  (format=lualatex 2024.7.18)  6 APR 2026 17:03
  restricted system commands enabled.
 **benedicamus_domino.tex
 (./benedicamus_domino.tex
@@ -929,8 +929,8 @@ Package pdflscape Info: Auto-detected driver: pdftex on input line 81.
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-Module gregoriotex Info: Processing gabc snippet... on input line 7
-Module gregoriotex Info: will use gregorio on input line 7
+Module gregoriotex Info: Processing gabc snippet... on input line 8
+Module gregoriotex Info: will use gregorio on input line 8
 Removing  `luaotfload.harf.finalize_vlist' from `post_linebreak_filter'.
 Removing  `Hook after line break' from `post_linebreak_filter'.
 Inserting `gregoriotex.post_linebreak' in `post_linebreak_filter'.
@@ -951,20 +951,20 @@ L3 programming layer <2024-02-20>
 )
 
 Here is how much of LuaTeX's memory you used:
- 25815 strings out of 476447
+ 25821 strings out of 476447
  100000,1977958 words of node,token memory allocated
- 1504 words of node memory still in use:
+ 1509 words of node memory still in use:
    19 hlist, 3 vlist, 11 rule, 1 local_par, 15 glue, 15 kern, 12 penalty, 10 gly
-ph, 227 attribute, 66 glue_spec, 29 attribute_list, 1 write, 1 user_defined node
+ph, 227 attribute, 67 glue_spec, 29 attribute_list, 1 write, 1 user_defined node
 s
-   avail lists: 2:4494,3:485,4:5,5:790,6:63,7:767,9:1007,10:3
- 47643 multiletter control sequences out of 65536+600000
- 48 fonts using 7880863 bytes
+   avail lists: 2:4534,3:496,4:6,5:813,6:65,7:788,9:1038,10:4
+ 47649 multiletter control sequences out of 65536+600000
+ 49 fonts using 7921671 bytes
  84i,5n,106p,659b,230s stack positions out of 10000i,1000n,20000p,200000b,200000s
-</Users/ljw/Library/Fonts/PlantinStd-Light.otf></usr/local/texlive/2024/texmf-di
-st/fonts/truetype/public/gregoriotex/greciliae.ttf></Users/ljw/Library/Fonts/Sab
+</usr/local/texlive/2024/texmf-dist/fonts/truetype/public/gregoriotex/greciliae.
+ttf></Users/ljw/Library/Fonts/PlantinStd-Light.otf></Users/ljw/Library/Fonts/Sab
 on.ttf>
-Output written on benedicamus_domino.pdf (3 pages, 17139 bytes).
+Output written on benedicamus_domino.pdf (3 pages, 17329 bytes).
 
 PDF statistics: 35 PDF objects out of 1000 (max. 8388607)
  20 compressed objects within 1 object stream

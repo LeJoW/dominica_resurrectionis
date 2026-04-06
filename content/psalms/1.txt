@@ -1,4 +1,4 @@
-Beátus vir, qui non ábiit in consílio impiórum, et in via peccatórum non stetit,
+Beátus vir, qui non ábiit in consílio impiórum, + et in via peccatórum non stetit,
     et in cáthedra pestiléntiæ non sedit:
 Sed in lege Dómini volúntas eius,
     et in lege eius meditábitur die ac nocte.
@@ -8,7 +8,7 @@ Et fólium eius non défluet:
     et ómnia quæcúmque fáciet, prosperabúntur.
 Non sic ímpii, non sic:
     sed tamquam pulvis, quem próicit ventus a fácie terræ.
-Ídeo non resúrgent ímpii in iudício:
+Ideo non resúrgent ímpii in iudício:
     neque peccatóres in concílio iustórum.
 Quóniam novit Dóminus viam iustórum:
     et iter impiórum períbit.

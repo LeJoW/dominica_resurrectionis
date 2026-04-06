@@ -1,4 +1,4 @@
-## Dominica Resurrectionis {I classis cum Octava privilegiata}
+## \GrandTitre <Dominica Resurrectionis> {I classis cum Octava privilegiata}
 
 ### Ad matutinum
 
@@ -13,7 +13,9 @@
 
 ![](surrexit_dominus_vere)
 
-> Chorus repetit *Surréxit Dóminus vere : \* Allelúia*.
+> Chorus repetit *Surréxit Dóminus vere : \*\,Allelúia*.
+
+#### Psalmus 94
 
 ![](94.1)
 
@@ -21,7 +23,7 @@
 
 ![](94.2)
 
-> Chorus : *\* Allelúia*. In sequenti Psalmi versu, ad verba
+> Chorus : *\*\,Allelúia*. In sequenti Psalmi versu, ad verba
 > *Veníte, adorémus, et procidámus ante Deum*, genuflectitur.
 
 ![](94.3)
@@ -30,7 +32,7 @@
 
 ![](94.4)
 
-> Chorus : *\* Allelúia*.
+> Chorus : *\*\,Allelúia*.
 
 ![](94.5)
 
@@ -38,9 +40,9 @@
 
 ![](94.G)
 
-> Chorus : *\* Allelúia*.
+> Chorus : *\*\,Allelúia*.
 
-> Cantatores : *Surréxit Dóminus vere*. Chorus : *\* Allelúia*.
+> Cantatores : *Surréxit Dóminus vere*. Chorus : *\*\,Allelúia*.
 
 > Hymni et capitula non dicuntur in aliqua Horarum, nec \kern1pt*\V*\unskip,
 > nisi in Nocturno.
@@ -51,24 +53,30 @@
 
 @(2d)[1G: Psalmus 1]
 
+![](ego_sum.ant)
+
 \bigskip
 
 ![](postulavi)
 
 @(1g)[2G: Psalmus 2]
 
+![](postulavi.ant)
+
 \bigskip
 
 ![](ego_dormivi)
 
-\eject
-
 @(8c)[3G: Psalmus 3]
+
+![](ego_dormivi.ant)
+
+\bigskip
 
 ![](surrexit_dominus_de_spulcro)
 
-\noindent Pater noster *secreto usque ad*§
-\V Et ne nos inducas in tentatiónem.§
+Pater noster *secreto usque ad*§
+\V Et ne nos indúcas in tentatiónem.§
 \R Sed líbera nos a malo.
 
 #### Absolutio
@@ -83,6 +91,8 @@ Evangélica léctio * sit nobis salus et protéctio.
 \R Amen.
 
 \lecture Léctio sancti Evangélii secúndum Marcum
+
+\smallskip
 
 #### Lectio I {Cap. 16, 1-7}
 
