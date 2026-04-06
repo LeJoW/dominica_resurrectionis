@@ -1,4 +1,4 @@
-## Dominica resurrectionis {I classis cum Octava privilegiata}
+## Dominica Resurrectionis {I classis cum Octava privilegiata}
 
 ### Ad matutinum
 
@@ -9,38 +9,38 @@
 ![](deus_in_adiutorium)
 
 
-### Ad invitatorium <Ad Matutinum>
+### Invitatorium <Ad Matutinum>
 
 ![](surrexit_dominus_vere)
 
-> Chorus repetit *Surréxit Dóminus vere~: alléluia*.
+> Chorus repetit *Surréxit Dóminus vere : \* Allelúia*.
 
 ![](94.1)
 
-> Chorus~: *Surréxit*.
+> Chorus : *Surréxit*.
 
 ![](94.2)
 
-> Chorus~: *Alléluia*. In sequenti Psalmi versu, ad verba
-> *Veníte, adorémus, et procidamus ante Deum*, genuflectitur.
+> Chorus : *\* Allelúia*. In sequenti Psalmi versu, ad verba
+> *Veníte, adorémus, et procidámus ante Deum*, genuflectitur.
 
 ![](94.3)
 
-> Chorus~: *Surréxit*.
+> Chorus : *Surréxit*.
 
 ![](94.4)
 
-> Chorus~: *Alléluia*.
+> Chorus : *\* Allelúia*.
 
 ![](94.5)
 
-> Chorus~: *Surréxit*.
+> Chorus : *Surréxit*.
 
 ![](94.G)
 
-> Chorus~: *Alléluia*.
+> Chorus : *\* Allelúia*.
 
-> Cantatores~: *Surréxit Dóminus*. Chorus~: *Alléluia*.
+> Cantatores : *Surréxit Dóminus vere*. Chorus : *\* Allelúia*.
 
 > Hymni et capitula non dicuntur in aliqua Horarum, nec \kern1pt*\V*\unskip,
 > nisi in Nocturno.
@@ -51,21 +51,19 @@
 
 @(2d)[1G: Psalmus 1]
 
-![](ego_sum.ant)
+\bigskip
 
 ![](postulavi)
 
-\eject
-
 @(1g)[2G: Psalmus 2]
 
-![](postulavi.ant)
+\bigskip
 
 ![](ego_dormivi)
 
-@(8c)[3G: Psalmus 3]
+\eject
 
-![](ego_dormivi.ant)
+@(8c)[3G: Psalmus 3]
 
 ![](surrexit_dominus_de_spulcro)
 
@@ -77,7 +75,7 @@
 
 ![](exaudi)
 
-> Lector~: \kern1pt*\V Iube, domne, benedicere.*
+> Lector : \kern1pt*\V Iube, domne, benedicere.*
 
 #### Benedictio
 
@@ -111,7 +109,7 @@ Tu autem, Dómine, miserére nobis.
 ![](angelus)
 
 
-> Lector~: \kern1pt*\V Iube, domne, benedicere.*
+> Lector : \kern1pt*\V Iube, domne, benedicere.*
 
 #### Benedictio
 
@@ -142,7 +140,7 @@ Tu autem, Dómine, miserére nobis.
 ![](cum_transisset)
 
 
-> Lector~: \kern1pt*\V Iube, domne, benedicere.*
+> Lector : \kern1pt*\V Iube, domne, benedicere.*
 
 #### Benedictio
 

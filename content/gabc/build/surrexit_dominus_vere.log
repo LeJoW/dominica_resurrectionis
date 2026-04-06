@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.18.0 (TeX Live 2024)  (format=lualatex 2024.7.18)  4 APR 2026 22:56
+This is LuaHBTeX, Version 1.18.0 (TeX Live 2024)  (format=lualatex 2024.7.18)  4 APR 2026 23:23
  restricted system commands enabled.
 **surrexit_dominus_vere.tex
 (./surrexit_dominus_vere.tex
@@ -750,10 +750,10 @@ Package fontspec Info: Font family 'PlantinStd-Light(1)' created for font
 (fontspec)             - 'small caps'  (m/sc) with NFSS spec.: 
 
 \gregoLineDepth=\dimen276
-Module gregoriotex Info: greciliae-hole : gre@font@variant@C : rescaling grecili
-ae-hole to 1500000.0 on input line 44
 Module gregoriotex Info: greciliae-hollow : gre@font@variant@B : rescaling greci
 liae-hollow to 1500000.0 on input line 44
+Module gregoriotex Info: greciliae-hole : gre@font@variant@C : rescaling grecili
+ae-hole to 1500000.0 on input line 44
 Module gregoriotex Info: greciliae : gre@font@variant@A : rescaling greciliae to
  1500000.0 on input line 44
 )
@@ -952,20 +952,20 @@ L3 programming layer <2024-02-20>
 )
 
 Here is how much of LuaTeX's memory you used:
- 25809 strings out of 476447
+ 25814 strings out of 476447
  100000,1977958 words of node,token memory allocated
  1504 words of node memory still in use:
    19 hlist, 3 vlist, 11 rule, 1 local_par, 15 glue, 15 kern, 12 penalty, 10 gly
 ph, 227 attribute, 66 glue_spec, 29 attribute_list, 1 write, 1 user_defined node
 s
-   avail lists: 2:2319,3:288,4:3,5:503,6:49,7:538,9:738,10:1
- 47637 multiletter control sequences out of 65536+600000
- 48 fonts using 7880863 bytes
+   avail lists: 2:2329,3:290,4:3,5:503,6:49,7:542,9:738,10:1
+ 47642 multiletter control sequences out of 65536+600000
+ 48 fonts using 7881183 bytes
  84i,5n,106p,662b,230s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </Users/ljw/Library/Fonts/PlantinStd-Light.otf></usr/local/texlive/2024/texmf-di
 st/fonts/truetype/public/gregoriotex/greciliae.ttf></Users/ljw/Library/Fonts/Sab
 on.ttf>
-Output written on surrexit_dominus_vere.pdf (2 pages, 16342 bytes).
+Output written on surrexit_dominus_vere.pdf (2 pages, 16523 bytes).
 
 PDF statistics: 32 PDF objects out of 1000 (max. 8388607)
  18 compressed objects within 1 object stream
